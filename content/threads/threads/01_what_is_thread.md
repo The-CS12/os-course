@@ -17,7 +17,7 @@ license: "CC BY-SA 4.0"
 # اول تصویر رو در /static/assets/img قرار بدید
 # سپس نام تصویر رو اینجا بگزارید مثلا x.jpeg
 
-image: ""
+image: "threads-02.svg"
 # اگر میخوای این مطلب کامنت داشته باشه...
 comments: true
 mathEnable: false
