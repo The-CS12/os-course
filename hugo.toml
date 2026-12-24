@@ -1,5 +1,5 @@
 baseURL = "https://os.cs12.ir"
-languageCode = "fa-ir"
+locale = "fa-ir"
 # بهتره که به این شکل باشه : اسم مبحث + به سبک تِرِد 
 # مثلا : شبکه به سبک تِرِد
 title = "سیستم عامل به سبک تِرِد"
