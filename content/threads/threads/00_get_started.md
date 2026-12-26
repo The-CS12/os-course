@@ -29,7 +29,7 @@ ____________________
 
 ### فهرست مطالب
 - What is Thread | ترد چیه؟ [[+]](https://os.cs12.ir/threads/threads/01_what_is_thread/)
-<!-- - Process VS Thread | تفاوت بین ترد ها و پراسس ها -->
+- Process VS Thread | تفاوت بین ترد ها و پراسس ها [[+]](https://os.cs12.ir/threads/threads/02_process_vs_thread/)
 <!-- - MultiThreading | معماری چند تردی (چند نخی) -->
 <!-- - Thread Switching | جا به جایی بین Thread ها -->
 
